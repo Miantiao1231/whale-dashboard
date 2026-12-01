@@ -12,9 +12,9 @@
   "members": {
     "Mianii": {
       "stats": {
-        "week_ac": 17,
-        "total_ac": 1071,
-        "total_subs": 2862,
+        "week_ac": 19,
+        "total_ac": 1073,
+        "total_subs": 2866,
         "ac_rate": 42.2,
         "topic_count": 18
       },
@@ -27,15 +27,15 @@
       },
       "weekly": {
         "this_week": {
-          "ac": 5,
-          "subs": 7
+          "ac": 7,
+          "subs": 11
         },
         "last_week": {
           "ac": 21,
           "subs": 34
         },
-        "ac_delta": -76,
-        "subs_delta": -79
+        "ac_delta": -67,
+        "subs_delta": -68
       },
       "achievements": {
         "achievements": [
@@ -190,8 +190,8 @@
             "target": 1500,
             "color": "orange",
             "earned": false,
-            "progress": 71,
-            "current": 1071,
+            "progress": 72,
+            "current": 1073,
             "earned_date": null,
             "unlock_hint": "累计 AC 1500 题"
           },
@@ -243,7 +243,7 @@
             "color": "red",
             "earned": false,
             "progress": 57,
-            "current": 2862,
+            "current": 2866,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
           },
@@ -256,7 +256,7 @@
             "color": "red",
             "earned": false,
             "progress": 54,
-            "current": 1071,
+            "current": 1073,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -295,7 +295,7 @@
             "color": "red",
             "earned": false,
             "progress": 36,
-            "current": 1071,
+            "current": 1073,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -334,7 +334,7 @@
             "color": "red",
             "earned": false,
             "progress": 21,
-            "current": 1071,
+            "current": 1073,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -1957,6 +1957,34 @@
       "lastSubmitDate": "2026-12-01",
       "recentSubmissions": [
         {
+          "time": "19:48",
+          "date": "2026-12-01",
+          "platform": "codeforces",
+          "problem": "106705G",
+          "verdict": "AC"
+        },
+        {
+          "time": "19:31",
+          "date": "2026-12-01",
+          "platform": "codeforces",
+          "problem": "106705K",
+          "verdict": "AC"
+        },
+        {
+          "time": "18:46",
+          "date": "2026-12-01",
+          "platform": "codeforces",
+          "problem": "106705K",
+          "verdict": "TLE"
+        },
+        {
+          "time": "18:33",
+          "date": "2026-12-01",
+          "platform": "codeforces",
+          "problem": "106705K",
+          "verdict": "TLE"
+        },
+        {
           "time": "17:08",
           "date": "2026-12-01",
           "platform": "codeforces",
@@ -2137,34 +2165,6 @@
           "platform": "codeforces",
           "problem": "106783E",
           "verdict": "WA"
-        },
-        {
-          "time": "17:24",
-          "date": "2026-11-24",
-          "platform": "codeforces",
-          "problem": "106783D",
-          "verdict": "RE"
-        },
-        {
-          "time": "15:47",
-          "date": "2026-11-24",
-          "platform": "codeforces",
-          "problem": "106783I",
-          "verdict": "AC"
-        },
-        {
-          "time": "15:23",
-          "date": "2026-11-24",
-          "platform": "codeforces",
-          "problem": "106783A",
-          "verdict": "AC"
-        },
-        {
-          "time": "21:11",
-          "date": "2026-11-23",
-          "platform": "codeforces",
-          "problem": "2064C",
-          "verdict": "AC"
         }
       ],
       "charts": {
@@ -2455,7 +2455,7 @@
                 ],
                 [
                   "2026-12-01",
-                  4
+                  6
                 ]
               ]
             }
@@ -2537,7 +2537,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 1207,
+                  "value": 1209,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -2573,7 +2573,7 @@
                   }
                 },
                 {
-                  "value": 128,
+                  "value": 130,
                   "itemStyle": {
                     "color": "#D17A3E",
                     "borderRadius": [
@@ -7531,6 +7531,14 @@
                 [
                   "2026-11-30",
                   800.0
+                ],
+                [
+                  "2026-12-01",
+                  800
+                ],
+                [
+                  "2026-12-01",
+                  800
                 ],
                 [
                   "2026-12-01",
@@ -14169,6 +14177,14 @@
                 ],
                 [
                   "2026-11-28",
+                  800
+                ],
+                [
+                  "2026-12-01",
+                  800
+                ],
+                [
+                  "2026-12-01",
                   800
                 ],
                 [
@@ -25290,10 +25306,10 @@
     },
     "lywyb": {
       "stats": {
-        "week_ac": 15,
-        "total_ac": 537,
-        "total_subs": 1385,
-        "ac_rate": 43.1,
+        "week_ac": 17,
+        "total_ac": 539,
+        "total_subs": 1387,
+        "ac_rate": 43.2,
         "topic_count": 18
       },
       "streak": {
@@ -25305,15 +25321,15 @@
       },
       "weekly": {
         "this_week": {
-          "ac": 1,
-          "subs": 1
+          "ac": 3,
+          "subs": 3
         },
         "last_week": {
           "ac": 15,
           "subs": 25
         },
-        "ac_delta": -93,
-        "subs_delta": -96
+        "ac_delta": -80,
+        "subs_delta": -88
       },
       "achievements": {
         "achievements": [
@@ -25396,6 +25412,19 @@
             "unlock_hint": "连续 21 天打卡"
           },
           {
+            "id": "es_2",
+            "name": "一发入魂",
+            "icon": "💥",
+            "type": "avg_subs",
+            "target": 2,
+            "color": "purple",
+            "earned": false,
+            "progress": 86,
+            "current": 2.33,
+            "earned_date": null,
+            "unlock_hint": "平均每 AC 一题 ≤ 2 次提交"
+          },
+          {
             "id": "fn_ac_rate_50",
             "name": "五五开",
             "icon": "⚖️",
@@ -25407,19 +25436,6 @@
             "current": 43,
             "earned_date": null,
             "unlock_hint": "AC 率达到 50%"
-          },
-          {
-            "id": "es_2",
-            "name": "一发入魂",
-            "icon": "💥",
-            "type": "avg_subs",
-            "target": 2,
-            "color": "purple",
-            "earned": false,
-            "progress": 85,
-            "current": 2.34,
-            "earned_date": null,
-            "unlock_hint": "平均每 AC 一题 ≤ 2 次提交"
           },
           {
             "id": "lg_200",
@@ -25560,7 +25576,7 @@
             "color": "purple",
             "earned": false,
             "progress": 72,
-            "current": 537,
+            "current": 539,
             "earned_date": null,
             "unlock_hint": "累计 AC 750 题"
           },
@@ -25599,7 +25615,7 @@
             "color": "orange",
             "earned": false,
             "progress": 69,
-            "current": 1385,
+            "current": 1387,
             "earned_date": null,
             "unlock_hint": "累计提交 2000 次"
           },
@@ -25703,7 +25719,7 @@
             "color": "orange",
             "earned": false,
             "progress": 54,
-            "current": 537,
+            "current": 539,
             "earned_date": null,
             "unlock_hint": "累计 AC 1000 题"
           },
@@ -25729,7 +25745,7 @@
             "color": "red",
             "earned": false,
             "progress": 47,
-            "current": 235,
+            "current": 237,
             "earned_date": null,
             "unlock_hint": "CF 平台 AC 500 题"
           },
@@ -25755,7 +25771,7 @@
             "color": "orange",
             "earned": false,
             "progress": 36,
-            "current": 537,
+            "current": 539,
             "earned_date": null,
             "unlock_hint": "累计 AC 1500 题"
           },
@@ -25807,7 +25823,7 @@
             "color": "red",
             "earned": false,
             "progress": 28,
-            "current": 1385,
+            "current": 1387,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
           },
@@ -25820,7 +25836,7 @@
             "color": "red",
             "earned": false,
             "progress": 27,
-            "current": 537,
+            "current": 539,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -25833,7 +25849,7 @@
             "color": "red",
             "earned": false,
             "progress": 18,
-            "current": 537,
+            "current": 539,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -25859,7 +25875,7 @@
             "color": "red",
             "earned": false,
             "progress": 11,
-            "current": 537,
+            "current": 539,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -26938,7 +26954,7 @@
             "color": "green",
             "earned": true,
             "progress": 100,
-            "current": 2.34,
+            "current": 2.33,
             "earned_date": "2025-10-19",
             "unlock_hint": "平均每 AC 一题 ≤ 4 次提交"
           },
@@ -26951,7 +26967,7 @@
             "color": "blue",
             "earned": true,
             "progress": 100,
-            "current": 2.34,
+            "current": 2.33,
             "earned_date": "2025-10-19",
             "unlock_hint": "平均每 AC 一题 ≤ 3 次提交"
           },
@@ -27131,11 +27147,6 @@
       "coachTips": {
         "collapsed": [
           {
-            "icon": "⚠️",
-            "accent": "amber",
-            "text": "本周日均 0.5 题，上周日均 2.1 题——先把热度捡回来"
-          },
-          {
             "icon": "🚀",
             "accent": "green",
             "text": "距「蓝名在望」只差 3% 进度——集中火力冲一下"
@@ -27244,6 +27255,20 @@
       },
       "lastSubmitDate": "2026-12-01",
       "recentSubmissions": [
+        {
+          "time": "19:49",
+          "date": "2026-12-01",
+          "platform": "codeforces",
+          "problem": "106705G",
+          "verdict": "AC"
+        },
+        {
+          "time": "19:32",
+          "date": "2026-12-01",
+          "platform": "codeforces",
+          "problem": "106705K",
+          "verdict": "AC"
+        },
         {
           "time": "15:08",
           "date": "2026-12-01",
@@ -27439,20 +27464,6 @@
           "platform": "codeforces",
           "problem": "2289C",
           "verdict": "AC"
-        },
-        {
-          "time": "17:42",
-          "date": "2026-11-22",
-          "platform": "codeforces",
-          "problem": "2289B",
-          "verdict": "AC"
-        },
-        {
-          "time": "17:40",
-          "date": "2026-11-22",
-          "platform": "codeforces",
-          "problem": "2289B",
-          "verdict": "WA"
         }
       ],
       "charts": {
@@ -27719,7 +27730,7 @@
                 ],
                 [
                   "2026-12-01",
-                  1
+                  3
                 ]
               ]
             }
@@ -27801,7 +27812,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 597,
+                  "value": 599,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -30366,6 +30377,14 @@
                 ],
                 [
                   "2026-11-28",
+                  800
+                ],
+                [
+                  "2026-12-01",
+                  800
+                ],
+                [
+                  "2026-12-01",
                   800
                 ],
                 [
@@ -36396,5 +36415,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-01 18:07"
+  "exportedAt": "2026-12-01 21:07"
 }

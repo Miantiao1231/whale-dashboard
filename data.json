@@ -12,30 +12,30 @@
   "members": {
     "Mianii": {
       "stats": {
-        "week_ac": 13,
-        "total_ac": 1067,
-        "total_subs": 2856,
+        "week_ac": 14,
+        "total_ac": 1068,
+        "total_subs": 2857,
         "ac_rate": 42.1,
         "topic_count": 18
       },
       "streak": {
-        "current": 3,
+        "current": 4,
         "longest": 53,
-        "last_active": "2026-11-30",
-        "days_since_last": 1,
+        "last_active": "2026-12-01",
+        "days_since_last": 0,
         "is_broken": false
       },
       "weekly": {
         "this_week": {
-          "ac": 1,
-          "subs": 1
+          "ac": 2,
+          "subs": 2
         },
         "last_week": {
           "ac": 21,
           "subs": 34
         },
-        "ac_delta": -95,
-        "subs_delta": -97
+        "ac_delta": -90,
+        "subs_delta": -94
       },
       "achievements": {
         "achievements": [
@@ -191,7 +191,7 @@
             "color": "orange",
             "earned": false,
             "progress": 71,
-            "current": 1067,
+            "current": 1068,
             "earned_date": null,
             "unlock_hint": "累计 AC 1500 题"
           },
@@ -243,7 +243,7 @@
             "color": "red",
             "earned": false,
             "progress": 57,
-            "current": 2856,
+            "current": 2857,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
           },
@@ -256,7 +256,7 @@
             "color": "red",
             "earned": false,
             "progress": 53,
-            "current": 1067,
+            "current": 1068,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -295,7 +295,7 @@
             "color": "red",
             "earned": false,
             "progress": 36,
-            "current": 1067,
+            "current": 1068,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -334,7 +334,7 @@
             "color": "red",
             "earned": false,
             "progress": 21,
-            "current": 1067,
+            "current": 1068,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -1855,7 +1855,7 @@
           {
             "icon": "⚠️",
             "accent": "amber",
-            "text": "本周日均 0.5 题，上周日均 3.0 题——先把热度捡回来"
+            "text": "本周日均 1.0 题，上周日均 3.0 题——先把热度捡回来"
           },
           {
             "icon": "🚀",
@@ -1959,8 +1959,15 @@
           }
         ]
       },
-      "lastSubmitDate": "2026-11-30",
+      "lastSubmitDate": "2026-12-01",
       "recentSubmissions": [
+        {
+          "time": "14:52",
+          "date": "2026-12-01",
+          "platform": "codeforces",
+          "problem": "106705A",
+          "verdict": "AC"
+        },
         {
           "time": "23:32",
           "date": "2026-11-30",
@@ -2162,13 +2169,6 @@
           "date": "2026-11-23",
           "platform": "codeforces",
           "problem": "2207B",
-          "verdict": "AC"
-        },
-        {
-          "time": "17:37",
-          "date": "2026-11-23",
-          "platform": "codeforces",
-          "problem": "2207A",
           "verdict": "AC"
         }
       ],
@@ -2457,6 +2457,10 @@
                 [
                   "2026-11-30",
                   1
+                ],
+                [
+                  "2026-12-01",
+                  1
                 ]
               ]
             }
@@ -2538,7 +2542,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 1203,
+                  "value": 1204,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -7532,6 +7536,10 @@
                 [
                   "2026-11-30",
                   800.0
+                ],
+                [
+                  "2026-12-01",
+                  800
                 ]
               ],
               "symbolSize": 7,
@@ -35207,7 +35215,7 @@
         "label": "小任",
         "rating": 1454,
         "rank": "2309",
-        "last_submit_days": 2,
+        "last_submit_days": 3,
         "nc_rating": 1297
       }
     ],
@@ -36365,5 +36373,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-01 12:07"
+  "exportedAt": "2026-12-01 15:07"
 }

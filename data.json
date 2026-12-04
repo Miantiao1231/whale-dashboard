@@ -35261,7 +35261,7 @@
         "label": "Mianiii",
         "rating": 1898,
         "rank": "347",
-        "last_submit_days": 0,
+        "last_submit_days": 1,
         "nc_rating": 1229
       },
       {
@@ -36435,5 +36435,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-04 15:07"
+  "exportedAt": "2026-12-04 18:07"
 }

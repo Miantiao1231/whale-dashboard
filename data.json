@@ -16009,46 +16009,33 @@
     },
     "Guitaring": {
       "stats": {
-        "week_ac": 0,
-        "total_ac": 381,
-        "total_subs": 1284,
-        "ac_rate": 36.4,
+        "week_ac": 3,
+        "total_ac": 384,
+        "total_subs": 1289,
+        "ac_rate": 36.5,
         "topic_count": 17
       },
       "streak": {
-        "current": 2,
+        "current": 1,
         "longest": 14,
-        "last_active": "2026-10-22",
-        "days_since_last": 47,
-        "is_broken": true
+        "last_active": "2026-12-07",
+        "days_since_last": 1,
+        "is_broken": false
       },
       "weekly": {
         "this_week": {
-          "ac": 0,
-          "subs": 0
+          "ac": 3,
+          "subs": 5
         },
         "last_week": {
           "ac": 0,
           "subs": 0
         },
-        "ac_delta": 0,
-        "subs_delta": 0
+        "ac_delta": 100,
+        "subs_delta": 100
       },
       "achievements": {
         "achievements": [
-          {
-            "id": "ft_200",
-            "name": "无瑕之人",
-            "icon": "😇",
-            "type": "first_try",
-            "target": 200,
-            "color": "red",
-            "earned": false,
-            "progress": 99,
-            "current": 198,
-            "earned_date": null,
-            "unlock_hint": "200 题首次提交即 AC"
-          },
           {
             "id": "r_1200",
             "name": "Pupil 绿名",
@@ -16063,6 +16050,19 @@
             "unlock_hint": "CF Rating 达到 1200"
           },
           {
+            "id": "ac_400",
+            "name": "四百勇士",
+            "icon": "🛡️",
+            "type": "total_ac",
+            "target": 400,
+            "color": "purple",
+            "earned": false,
+            "progress": 96,
+            "current": 384,
+            "earned_date": null,
+            "unlock_hint": "累计 AC 400 题"
+          },
+          {
             "id": "df_2400",
             "name": "巅峰对决",
             "icon": "🏆",
@@ -16074,19 +16074,6 @@
             "current": 2300.0,
             "earned_date": null,
             "unlock_hint": "解决难度 >= 2400 的题目"
-          },
-          {
-            "id": "ac_400",
-            "name": "四百勇士",
-            "icon": "🛡️",
-            "type": "total_ac",
-            "target": 400,
-            "color": "purple",
-            "earned": false,
-            "progress": 95,
-            "current": 381,
-            "earned_date": null,
-            "unlock_hint": "累计 AC 400 题"
           },
           {
             "id": "tp_18",
@@ -16206,6 +16193,19 @@
             "unlock_hint": "单月活跃 25 天"
           },
           {
+            "id": "nc_200",
+            "name": "牛客传说",
+            "icon": "🦬",
+            "type": "nc_ac",
+            "target": 200,
+            "color": "orange",
+            "earned": false,
+            "progress": 79,
+            "current": 158,
+            "earned_date": null,
+            "unlock_hint": "牛客 AC 200 题"
+          },
+          {
             "id": "r_1500",
             "name": "蓝名在望",
             "icon": "🔷",
@@ -16219,19 +16219,6 @@
             "unlock_hint": "CF Rating 达到 1500"
           },
           {
-            "id": "nc_200",
-            "name": "牛客传说",
-            "icon": "🦬",
-            "type": "nc_ac",
-            "target": 200,
-            "color": "orange",
-            "earned": false,
-            "progress": 78,
-            "current": 155,
-            "earned_date": null,
-            "unlock_hint": "牛客 AC 200 题"
-          },
-          {
             "id": "ac_500",
             "name": "五百题",
             "icon": "🔥",
@@ -16239,8 +16226,8 @@
             "target": 500,
             "color": "purple",
             "earned": false,
-            "progress": 76,
-            "current": 381,
+            "progress": 77,
+            "current": 384,
             "earned_date": null,
             "unlock_hint": "累计 AC 500 题"
           },
@@ -16305,7 +16292,7 @@
             "color": "purple",
             "earned": false,
             "progress": 69,
-            "current": 2.9,
+            "current": 2.88,
             "earned_date": null,
             "unlock_hint": "平均每 AC 一题 ≤ 2 次提交"
           },
@@ -16357,7 +16344,7 @@
             "color": "orange",
             "earned": false,
             "progress": 64,
-            "current": 1284,
+            "current": 1289,
             "earned_date": null,
             "unlock_hint": "累计提交 2000 次"
           },
@@ -16461,7 +16448,7 @@
             "color": "purple",
             "earned": false,
             "progress": 51,
-            "current": 381,
+            "current": 384,
             "earned_date": null,
             "unlock_hint": "累计 AC 750 题"
           },
@@ -16552,7 +16539,7 @@
             "color": "orange",
             "earned": false,
             "progress": 38,
-            "current": 381,
+            "current": 384,
             "earned_date": null,
             "unlock_hint": "累计 AC 1000 题"
           },
@@ -16622,6 +16609,19 @@
             "unlock_hint": "连续 50 天打卡"
           },
           {
+            "id": "ac_1500",
+            "name": "千五战神",
+            "icon": "🗡️",
+            "type": "total_ac",
+            "target": 1500,
+            "color": "orange",
+            "earned": false,
+            "progress": 26,
+            "current": 384,
+            "earned_date": null,
+            "unlock_hint": "累计 AC 1500 题"
+          },
+          {
             "id": "fn_sub_5000",
             "name": "提交狂魔",
             "icon": "📮",
@@ -16630,22 +16630,9 @@
             "color": "red",
             "earned": false,
             "progress": 26,
-            "current": 1284,
+            "current": 1289,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
-          },
-          {
-            "id": "ac_1500",
-            "name": "千五战神",
-            "icon": "🗡️",
-            "type": "total_ac",
-            "target": 1500,
-            "color": "orange",
-            "earned": false,
-            "progress": 25,
-            "current": 381,
-            "earned_date": null,
-            "unlock_hint": "累计 AC 1500 题"
           },
           {
             "id": "ac_2000",
@@ -16656,7 +16643,7 @@
             "color": "red",
             "earned": false,
             "progress": 19,
-            "current": 381,
+            "current": 384,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -16682,7 +16669,7 @@
             "color": "red",
             "earned": false,
             "progress": 13,
-            "current": 381,
+            "current": 384,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -16721,7 +16708,7 @@
             "color": "red",
             "earned": false,
             "progress": 8,
-            "current": 381,
+            "current": 384,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -17376,6 +17363,19 @@
             "unlock_hint": "100 题首次提交即 AC"
           },
           {
+            "id": "ft_200",
+            "name": "无瑕之人",
+            "icon": "😇",
+            "type": "first_try",
+            "target": 200,
+            "color": "red",
+            "earned": true,
+            "progress": 100,
+            "current": 200,
+            "earned_date": "2026-12-07",
+            "unlock_hint": "200 题首次提交即 AC"
+          },
+          {
             "id": "dh_1",
             "name": "不服输",
             "icon": "🥊",
@@ -17644,7 +17644,7 @@
             "color": "green",
             "earned": true,
             "progress": 100,
-            "current": 2.9,
+            "current": 2.88,
             "earned_date": "2025-10-05",
             "unlock_hint": "平均每 AC 一题 ≤ 4 次提交"
           },
@@ -17657,7 +17657,7 @@
             "color": "blue",
             "earned": true,
             "progress": 100,
-            "current": 2.9,
+            "current": 2.88,
             "earned_date": "2025-10-05",
             "unlock_hint": "平均每 AC 一题 ≤ 3 次提交"
           },
@@ -17831,20 +17831,20 @@
             "unlock_hint": "四个难度段覆盖 4 段"
           }
         ],
-        "earned_count": 85,
+        "earned_count": 86,
         "total_count": 138,
         "next_milestone": {
-          "id": "ft_200",
-          "name": "无瑕之人",
-          "icon": "😇",
-          "type": "first_try",
-          "target": 200,
-          "color": "red",
+          "id": "r_1200",
+          "name": "Pupil 绿名",
+          "icon": "🐣",
+          "type": "rating",
+          "target": 1200,
+          "color": "green",
           "earned": false,
-          "progress": 99,
-          "current": 198,
+          "progress": 97,
+          "current": 1166,
           "earned_date": null,
-          "unlock_hint": "200 题首次提交即 AC"
+          "unlock_hint": "CF Rating 达到 1200"
         }
       },
       "coachTips": {
@@ -17852,7 +17852,7 @@
           {
             "icon": "🚀",
             "accent": "green",
-            "text": "距「无瑕之人」只差 1% 进度——集中火力冲一下"
+            "text": "距「Pupil 绿名」只差 3% 进度——集中火力冲一下"
           }
         ],
         "sections": [
@@ -17916,12 +17916,12 @@
               {
                 "icon": "🎯",
                 "accent": "green",
-                "text": "距「无瑕之人」还有 2（进度 99%）"
+                "text": "距「Pupil 绿名」还有 34（进度 97%）"
               },
               {
                 "icon": "🎯",
                 "accent": "green",
-                "text": "距「Pupil 绿名」还有 34（进度 97%）"
+                "text": "距「四百勇士」还有 16（进度 96%）"
               },
               {
                 "icon": "🎯",
@@ -17944,8 +17944,43 @@
           }
         ]
       },
-      "lastSubmitDate": "2026-10-22",
+      "lastSubmitDate": "2026-12-07",
       "recentSubmissions": [
+        {
+          "time": "15:01",
+          "date": "2026-12-07",
+          "platform": "nowcoder",
+          "problem": "329166",
+          "verdict": "WA"
+        },
+        {
+          "time": "14:45",
+          "date": "2026-12-07",
+          "platform": "nowcoder",
+          "problem": "328277",
+          "verdict": "AC"
+        },
+        {
+          "time": "14:44",
+          "date": "2026-12-07",
+          "platform": "nowcoder",
+          "problem": "328286",
+          "verdict": "AC"
+        },
+        {
+          "time": "14:11",
+          "date": "2026-12-07",
+          "platform": "nowcoder",
+          "problem": "329162",
+          "verdict": "WA"
+        },
+        {
+          "time": "13:58",
+          "date": "2026-12-07",
+          "platform": "nowcoder",
+          "problem": "328275",
+          "verdict": "AC"
+        },
         {
           "time": "09:05",
           "date": "2026-10-22",
@@ -18120,41 +18155,6 @@
           "platform": "codeforces",
           "problem": "105657K",
           "verdict": "AC"
-        },
-        {
-          "time": "20:51",
-          "date": "2026-10-11",
-          "platform": "codeforces",
-          "problem": "105657A",
-          "verdict": "WA"
-        },
-        {
-          "time": "19:05",
-          "date": "2026-10-11",
-          "platform": "codeforces",
-          "problem": "105657E",
-          "verdict": "MLE"
-        },
-        {
-          "time": "00:29",
-          "date": "2026-10-11",
-          "platform": "codeforces",
-          "problem": "2271C",
-          "verdict": "WA"
-        },
-        {
-          "time": "23:43",
-          "date": "2026-10-10",
-          "platform": "codeforces",
-          "problem": "2271B",
-          "verdict": "WA"
-        },
-        {
-          "time": "23:42",
-          "date": "2026-10-10",
-          "platform": "codeforces",
-          "problem": "2271B",
-          "verdict": "WA"
         }
       ],
       "charts": {
@@ -18213,7 +18213,7 @@
           },
           "visualMap": {
             "min": 0,
-            "max": 1,
+            "max": 3,
             "calculable": false,
             "show": false,
             "inRange": {
@@ -18242,6 +18242,10 @@
                 [
                   "2026-10-22",
                   1
+                ],
+                [
+                  "2026-12-07",
+                  3
                 ]
               ]
             }
@@ -18323,7 +18327,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 468,
+                  "value": 471,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -18335,7 +18339,7 @@
                   }
                 },
                 {
-                  "value": 582,
+                  "value": 584,
                   "itemStyle": {
                     "color": "#D16262",
                     "borderRadius": [
@@ -20377,6 +20381,18 @@
                 [
                   "2026-10-22",
                   1600.0
+                ],
+                [
+                  "2026-12-07",
+                  800
+                ],
+                [
+                  "2026-12-07",
+                  800
+                ],
+                [
+                  "2026-12-07",
+                  800
                 ]
               ],
               "symbolSize": 7,
@@ -23652,6 +23668,14 @@
                 [
                   "2026-10-21",
                   1500.0
+                ],
+                [
+                  "2026-12-07",
+                  800
+                ],
+                [
+                  "2026-12-07",
+                  800
                 ]
               ],
               "symbolSize": 5,
@@ -35250,7 +35274,7 @@
         "label": "小宋",
         "rating": 1166,
         "rank": "newbie",
-        "last_submit_days": 46,
+        "last_submit_days": 0,
         "nc_rating": 561
       },
       {
@@ -36416,5 +36440,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-08 03:07"
+  "exportedAt": "2026-12-08 04:08"
 }

@@ -12,9 +12,9 @@
   "members": {
     "Mianii": {
       "stats": {
-        "week_ac": 16,
-        "total_ac": 1082,
-        "total_subs": 2882,
+        "week_ac": 18,
+        "total_ac": 1084,
+        "total_subs": 2887,
         "ac_rate": 42.3,
         "topic_count": 18
       },
@@ -27,15 +27,15 @@
       },
       "weekly": {
         "this_week": {
-          "ac": 2,
-          "subs": 5
+          "ac": 4,
+          "subs": 10
         },
         "last_week": {
           "ac": 15,
           "subs": 22
         },
-        "ac_delta": -87,
-        "subs_delta": -77
+        "ac_delta": -73,
+        "subs_delta": -55
       },
       "achievements": {
         "achievements": [
@@ -191,7 +191,7 @@
             "color": "orange",
             "earned": false,
             "progress": 72,
-            "current": 1082,
+            "current": 1084,
             "earned_date": null,
             "unlock_hint": "累计 AC 1500 题"
           },
@@ -243,7 +243,7 @@
             "color": "red",
             "earned": false,
             "progress": 58,
-            "current": 2882,
+            "current": 2887,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
           },
@@ -256,7 +256,7 @@
             "color": "red",
             "earned": false,
             "progress": 54,
-            "current": 1082,
+            "current": 1084,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -295,7 +295,7 @@
             "color": "red",
             "earned": false,
             "progress": 36,
-            "current": 1082,
+            "current": 1084,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -334,7 +334,7 @@
             "color": "red",
             "earned": false,
             "progress": 22,
-            "current": 1082,
+            "current": 1084,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -1853,11 +1853,6 @@
       "coachTips": {
         "collapsed": [
           {
-            "icon": "⚠️",
-            "accent": "amber",
-            "text": "本周日均 1.0 题，上周日均 2.1 题——先把热度捡回来"
-          },
-          {
             "icon": "🚀",
             "accent": "green",
             "text": "距「Candidate Master 紫名」只差 0% 进度——集中火力冲一下"
@@ -1961,6 +1956,41 @@
       },
       "lastSubmitDate": "2026-12-08",
       "recentSubmissions": [
+        {
+          "time": "17:03",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714J",
+          "verdict": "WA"
+        },
+        {
+          "time": "16:40",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714G",
+          "verdict": "AC"
+        },
+        {
+          "time": "16:06",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714A",
+          "verdict": "AC"
+        },
+        {
+          "time": "16:01",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714A",
+          "verdict": "WA"
+        },
+        {
+          "time": "15:21",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714J",
+          "verdict": "WA"
+        },
         {
           "time": "15:02",
           "date": "2026-12-08",
@@ -2135,41 +2165,6 @@
           "platform": "codeforces",
           "problem": "106705C",
           "verdict": "AC"
-        },
-        {
-          "time": "14:52",
-          "date": "2026-12-01",
-          "platform": "codeforces",
-          "problem": "106705A",
-          "verdict": "AC"
-        },
-        {
-          "time": "23:32",
-          "date": "2026-11-30",
-          "platform": "codeforces",
-          "problem": "2229A",
-          "verdict": "AC"
-        },
-        {
-          "time": "23:46",
-          "date": "2026-11-29",
-          "platform": "codeforces",
-          "problem": "2218A",
-          "verdict": "AC"
-        },
-        {
-          "time": "20:41",
-          "date": "2026-11-28",
-          "platform": "codeforces",
-          "problem": "2292B",
-          "verdict": "AC"
-        },
-        {
-          "time": "20:39",
-          "date": "2026-11-28",
-          "platform": "codeforces",
-          "problem": "2292B",
-          "verdict": "WA"
         }
       ],
       "charts": {
@@ -2456,7 +2451,7 @@
                 ],
                 [
                   "2026-12-08",
-                  2
+                  4
                 ]
               ]
             }
@@ -2538,7 +2533,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 1219,
+                  "value": 1221,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -2550,7 +2545,7 @@
                   }
                 },
                 {
-                  "value": 991,
+                  "value": 994,
                   "itemStyle": {
                     "color": "#D16262",
                     "borderRadius": [
@@ -7587,6 +7582,14 @@
                 ],
                 [
                   "2026-12-06",
+                  800
+                ],
+                [
+                  "2026-12-08",
+                  800
+                ],
+                [
+                  "2026-12-08",
                   800
                 ],
                 [
@@ -14246,6 +14249,18 @@
                 ],
                 [
                   "2026-12-06",
+                  800
+                ],
+                [
+                  "2026-12-08",
+                  800
+                ],
+                [
+                  "2026-12-08",
+                  800
+                ],
+                [
+                  "2026-12-08",
                   800
                 ],
                 [
@@ -36464,5 +36479,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-08 15:07"
+  "exportedAt": "2026-12-08 18:07"
 }

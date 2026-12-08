@@ -12,9 +12,9 @@
   "members": {
     "Mianii": {
       "stats": {
-        "week_ac": 18,
-        "total_ac": 1084,
-        "total_subs": 2887,
+        "week_ac": 20,
+        "total_ac": 1086,
+        "total_subs": 2890,
         "ac_rate": 42.3,
         "topic_count": 18
       },
@@ -27,15 +27,15 @@
       },
       "weekly": {
         "this_week": {
-          "ac": 4,
-          "subs": 10
+          "ac": 6,
+          "subs": 13
         },
         "last_week": {
           "ac": 15,
           "subs": 22
         },
-        "ac_delta": -73,
-        "subs_delta": -55
+        "ac_delta": -60,
+        "subs_delta": -41
       },
       "achievements": {
         "achievements": [
@@ -125,8 +125,8 @@
             "target": 2,
             "color": "purple",
             "earned": false,
-            "progress": 82,
-            "current": 2.45,
+            "progress": 81,
+            "current": 2.46,
             "earned_date": null,
             "unlock_hint": "平均每 AC 一题 ≤ 2 次提交"
           },
@@ -191,7 +191,7 @@
             "color": "orange",
             "earned": false,
             "progress": 72,
-            "current": 1084,
+            "current": 1086,
             "earned_date": null,
             "unlock_hint": "累计 AC 1500 题"
           },
@@ -243,7 +243,7 @@
             "color": "red",
             "earned": false,
             "progress": 58,
-            "current": 2887,
+            "current": 2890,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
           },
@@ -256,7 +256,7 @@
             "color": "red",
             "earned": false,
             "progress": 54,
-            "current": 1084,
+            "current": 1086,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -295,7 +295,7 @@
             "color": "red",
             "earned": false,
             "progress": 36,
-            "current": 1084,
+            "current": 1086,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -334,7 +334,7 @@
             "color": "red",
             "earned": false,
             "progress": 22,
-            "current": 1084,
+            "current": 1086,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -1582,7 +1582,7 @@
             "color": "green",
             "earned": true,
             "progress": 100,
-            "current": 2.45,
+            "current": 2.46,
             "earned_date": "2025-09-09",
             "unlock_hint": "平均每 AC 一题 ≤ 4 次提交"
           },
@@ -1595,7 +1595,7 @@
             "color": "blue",
             "earned": true,
             "progress": 100,
-            "current": 2.45,
+            "current": 2.46,
             "earned_date": "2025-09-09",
             "unlock_hint": "平均每 AC 一题 ≤ 3 次提交"
           },
@@ -1957,6 +1957,27 @@
       "lastSubmitDate": "2026-12-08",
       "recentSubmissions": [
         {
+          "time": "18:26",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714J",
+          "verdict": "AC"
+        },
+        {
+          "time": "18:19",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714J",
+          "verdict": "WA"
+        },
+        {
+          "time": "18:14",
+          "date": "2026-12-08",
+          "platform": "codeforces",
+          "problem": "106714I",
+          "verdict": "AC"
+        },
+        {
           "time": "17:03",
           "date": "2026-12-08",
           "platform": "codeforces",
@@ -2143,27 +2164,6 @@
           "date": "2026-12-01",
           "platform": "codeforces",
           "problem": "106705D",
-          "verdict": "AC"
-        },
-        {
-          "time": "16:15",
-          "date": "2026-12-01",
-          "platform": "codeforces",
-          "problem": "106705D",
-          "verdict": "WA"
-        },
-        {
-          "time": "16:04",
-          "date": "2026-12-01",
-          "platform": "codeforces",
-          "problem": "106705D",
-          "verdict": "WA"
-        },
-        {
-          "time": "15:08",
-          "date": "2026-12-01",
-          "platform": "codeforces",
-          "problem": "106705C",
           "verdict": "AC"
         }
       ],
@@ -2451,7 +2451,7 @@
                 ],
                 [
                   "2026-12-08",
-                  4
+                  6
                 ]
               ]
             }
@@ -2533,7 +2533,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 1221,
+                  "value": 1223,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -2545,7 +2545,7 @@
                   }
                 },
                 {
-                  "value": 994,
+                  "value": 995,
                   "itemStyle": {
                     "color": "#D16262",
                     "borderRadius": [
@@ -7582,6 +7582,14 @@
                 ],
                 [
                   "2026-12-06",
+                  800
+                ],
+                [
+                  "2026-12-08",
+                  800
+                ],
+                [
+                  "2026-12-08",
                   800
                 ],
                 [
@@ -14249,6 +14257,10 @@
                 ],
                 [
                   "2026-12-06",
+                  800
+                ],
+                [
+                  "2026-12-08",
                   800
                 ],
                 [
@@ -35321,7 +35333,7 @@
         "label": "小任",
         "rating": 1454,
         "rank": "2309",
-        "last_submit_days": 5,
+        "last_submit_days": 6,
         "nc_rating": 1297
       }
     ],
@@ -36479,5 +36491,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-08 18:07"
+  "exportedAt": "2026-12-08 21:07"
 }

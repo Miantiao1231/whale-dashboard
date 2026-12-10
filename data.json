@@ -35365,7 +35365,7 @@
         "label": "Mianiii",
         "rating": 1898,
         "rank": "347",
-        "last_submit_days": 0,
+        "last_submit_days": 1,
         "nc_rating": 1229
       },
       {
@@ -35381,7 +35381,7 @@
         "label": "小任",
         "rating": 1454,
         "rank": "2309",
-        "last_submit_days": 7,
+        "last_submit_days": 8,
         "nc_rating": 1297
       }
     ],
@@ -36539,5 +36539,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-10 18:07"
+  "exportedAt": "2026-12-10 21:07"
 }

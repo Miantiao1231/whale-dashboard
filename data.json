@@ -12,30 +12,30 @@
   "members": {
     "Mianii": {
       "stats": {
-        "week_ac": 19,
-        "total_ac": 1096,
-        "total_subs": 2914,
-        "ac_rate": 42.3,
+        "week_ac": 21,
+        "total_ac": 1098,
+        "total_subs": 2916,
+        "ac_rate": 42.4,
         "topic_count": 18
       },
       "streak": {
-        "current": 5,
+        "current": 6,
         "longest": 53,
-        "last_active": "2026-12-12",
-        "days_since_last": 1,
+        "last_active": "2026-12-13",
+        "days_since_last": 0,
         "is_broken": false
       },
       "weekly": {
         "this_week": {
-          "ac": 16,
-          "subs": 37
+          "ac": 18,
+          "subs": 39
         },
         "last_week": {
           "ac": 15,
           "subs": 22
         },
-        "ac_delta": 7,
-        "subs_delta": 68
+        "ac_delta": 20,
+        "subs_delta": 77
       },
       "achievements": {
         "achievements": [
@@ -191,7 +191,7 @@
             "color": "orange",
             "earned": false,
             "progress": 73,
-            "current": 1096,
+            "current": 1098,
             "earned_date": null,
             "unlock_hint": "累计 AC 1500 题"
           },
@@ -243,7 +243,7 @@
             "color": "red",
             "earned": false,
             "progress": 58,
-            "current": 2914,
+            "current": 2916,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
           },
@@ -256,7 +256,7 @@
             "color": "red",
             "earned": false,
             "progress": 55,
-            "current": 1096,
+            "current": 1098,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -295,7 +295,7 @@
             "color": "red",
             "earned": false,
             "progress": 37,
-            "current": 1096,
+            "current": 1098,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -334,7 +334,7 @@
             "color": "red",
             "earned": false,
             "progress": 22,
-            "current": 1096,
+            "current": 1098,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -1954,8 +1954,22 @@
           }
         ]
       },
-      "lastSubmitDate": "2026-12-12",
+      "lastSubmitDate": "2026-12-13",
       "recentSubmissions": [
+        {
+          "time": "20:46",
+          "date": "2026-12-13",
+          "platform": "codeforces",
+          "problem": "2295C",
+          "verdict": "AC"
+        },
+        {
+          "time": "20:25",
+          "date": "2026-12-13",
+          "platform": "codeforces",
+          "problem": "2295B",
+          "verdict": "AC"
+        },
         {
           "time": "23:59",
           "date": "2026-12-12",
@@ -2151,20 +2165,6 @@
           "platform": "codeforces",
           "problem": "106714J",
           "verdict": "WA"
-        },
-        {
-          "time": "16:40",
-          "date": "2026-12-08",
-          "platform": "codeforces",
-          "problem": "106714G",
-          "verdict": "AC"
-        },
-        {
-          "time": "16:06",
-          "date": "2026-12-08",
-          "platform": "codeforces",
-          "problem": "106714A",
-          "verdict": "AC"
         }
       ],
       "charts": {
@@ -2448,6 +2448,10 @@
                 [
                   "2026-12-12",
                   2
+                ],
+                [
+                  "2026-12-13",
+                  2
                 ]
               ]
             }
@@ -2529,7 +2533,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 1234,
+                  "value": 1236,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -7647,6 +7651,14 @@
                 [
                   "2026-12-12",
                   1700.0
+                ],
+                [
+                  "2026-12-13",
+                  800
+                ],
+                [
+                  "2026-12-13",
+                  800
                 ]
               ],
               "symbolSize": 7,
@@ -14626,16 +14638,16 @@
               "type": "bar",
               "stack": "total",
               "data": [
-                27,
-                202,
-                167,
+                28,
+                203,
+                168,
                 50,
                 69,
                 43,
                 21,
                 76,
                 72,
-                170,
+                171,
                 93,
                 19,
                 16,
@@ -36582,5 +36594,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-13 18:07"
+  "exportedAt": "2026-12-13 21:07"
 }

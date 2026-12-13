@@ -12,7 +12,7 @@
   "members": {
     "Mianii": {
       "stats": {
-        "week_ac": 21,
+        "week_ac": 18,
         "total_ac": 1098,
         "total_subs": 2916,
         "ac_rate": 42.4,
@@ -22,20 +22,20 @@
         "current": 6,
         "longest": 53,
         "last_active": "2026-12-13",
-        "days_since_last": 0,
+        "days_since_last": 1,
         "is_broken": false
       },
       "weekly": {
         "this_week": {
+          "ac": 0,
+          "subs": 0
+        },
+        "last_week": {
           "ac": 18,
           "subs": 39
         },
-        "last_week": {
-          "ac": 15,
-          "subs": 22
-        },
-        "ac_delta": 20,
-        "subs_delta": 77
+        "ac_delta": -100,
+        "subs_delta": -100
       },
       "achievements": {
         "achievements": [
@@ -1853,6 +1853,11 @@
       "coachTips": {
         "collapsed": [
           {
+            "icon": "⚠️",
+            "accent": "amber",
+            "text": "本周日均 0.0 题，上周日均 2.6 题——先把热度捡回来"
+          },
+          {
             "icon": "🚀",
             "accent": "green",
             "text": "距「Candidate Master 紫名」只差 0% 进度——集中火力冲一下"
@@ -1867,35 +1872,35 @@
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1900 1092F Tree with Maximum Cost · 第3轮 · 超期 83 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· dfs and similar,dp,trees",
+                "text": "1900 1092F Tree with Maximum Cost · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· dfs and similar,dp,trees",
                 "problem_id": "1092F",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1900 547B Mike and Feet · 第3轮 · 超期 83 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· binary search,data structures,dp,dsu",
+                "text": "1900 547B Mike and Feet · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· binary search,data structures,dp,dsu",
                 "problem_id": "547B",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1900 1313C2 Skyscrapers (hard version) · 第3轮 · 超期 83 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· data structures,dp,greedy",
+                "text": "1900 1313C2 Skyscrapers (hard version) · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· data structures,dp,greedy",
                 "problem_id": "1313C2",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "2000 1132F Clear the String · 第3轮 · 超期 83 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· dp",
+                "text": "2000 1132F Clear the String · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· dp",
                 "problem_id": "1132F",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "2000 2257E Busy Beaver · 第3轮 · 超期 81 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· brute force,data structures,divide and conquer,dp,greedy,implementation,sortings",
+                "text": "2000 2257E Busy Beaver · 第3轮 · 超期 82 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· brute force,data structures,divide and conquer,dp,greedy,implementation,sortings",
                 "problem_id": "2257E",
                 "platform": "codeforces"
               }
@@ -2183,8 +2188,8 @@
           },
           "calendar": {
             "range": [
-              "2026-10-19",
-              "2026-12-13"
+              "2026-10-20",
+              "2026-12-14"
             ],
             "cellSize": "auto",
             "splitLine": {
@@ -2223,7 +2228,7 @@
           },
           "visualMap": {
             "min": 0,
-            "max": 12,
+            "max": 9,
             "calculable": false,
             "show": false,
             "inRange": {
@@ -2241,10 +2246,6 @@
               "type": "heatmap",
               "coordinateSystem": "calendar",
               "data": [
-                [
-                  "2026-10-19",
-                  12
-                ],
                 [
                   "2026-10-20",
                   4
@@ -15241,7 +15242,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -15260,7 +15260,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -15297,10 +15298,6 @@
                 "symbolSize": 5,
                 "connectNulls": false,
                 "data": [
-                  {
-                    "value": 1900.0,
-                    "solved": 2
-                  },
                   {
                     "value": 1106.2,
                     "solved": 16
@@ -15376,7 +15373,8 @@
                   {
                     "value": 1700.0,
                     "solved": 1
-                  }
+                  },
+                  null
                 ],
                 "lineStyle": {
                   "color": "#5C8AD5",
@@ -15535,7 +15533,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -15554,7 +15551,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -15593,10 +15591,6 @@
                 "connectNulls": false,
                 "data": [
                   {
-                    "value": 3.0,
-                    "solved": 1
-                  },
-                  {
                     "value": 2.0,
                     "solved": 1
                   },
@@ -15632,6 +15626,7 @@
                     "value": 1.8,
                     "solved": 5
                   },
+                  null,
                   null,
                   null,
                   null,
@@ -15912,7 +15907,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -15931,7 +15925,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -15970,7 +15965,6 @@
                 "connectNulls": false,
                 "data": [
                   null,
-                  null,
                   {
                     "value": 1.0,
                     "solved": 3
@@ -15999,6 +15993,7 @@
                     "value": 3.5,
                     "solved": 2
                   },
+                  null,
                   null,
                   null,
                   null,
@@ -16177,20 +16172,20 @@
         "current": 1,
         "longest": 14,
         "last_active": "2026-12-07",
-        "days_since_last": 6,
+        "days_since_last": 7,
         "is_broken": true
       },
       "weekly": {
         "this_week": {
-          "ac": 3,
-          "subs": 5
-        },
-        "last_week": {
           "ac": 0,
           "subs": 0
         },
-        "ac_delta": 100,
-        "subs_delta": 100
+        "last_week": {
+          "ac": 3,
+          "subs": 5
+        },
+        "ac_delta": -100,
+        "subs_delta": -100
       },
       "achievements": {
         "achievements": [
@@ -18008,6 +18003,11 @@
       "coachTips": {
         "collapsed": [
           {
+            "icon": "⚠️",
+            "accent": "amber",
+            "text": "本周日均 0.0 题，上周日均 0.4 题——先把热度捡回来"
+          },
+          {
             "icon": "🚀",
             "accent": "green",
             "text": "距「Pupil 绿名」只差 3% 进度——集中火力冲一下"
@@ -18022,28 +18022,28 @@
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 93 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1259 的 +241）· 2-sat,constructive algorithms,greedy",
+                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 94 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1259 的 +241）· 2-sat,constructive algorithms,greedy",
                 "problem_id": "2259E",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1400 2252C Risky Tower · 第3轮 · 超期 88 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1162 的 +238）· binary search,brute force,data structures,greedy,sortings",
+                "text": "1400 2252C Risky Tower · 第3轮 · 超期 89 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1162 的 +238）· binary search,brute force,data structures,greedy,sortings",
                 "problem_id": "2252C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 1791F Range Update Point Query · 第1轮 · 超期 70 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1200 的 +300）· binary search,brute force,data structures",
+                "text": "1500 1791F Range Update Point Query · 第1轮 · 超期 71 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1200 的 +300）· binary search,brute force,data structures",
                 "problem_id": "1791F",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1400 2271C XOR Problem · 第1轮 · 超期 51 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1148 的 +252）· bitmasks,constructive algorithms,graphs,greedy,math",
+                "text": "1400 2271C XOR Problem · 第1轮 · 超期 52 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1148 的 +252）· bitmasks,constructive algorithms,graphs,greedy,math",
                 "problem_id": "2271C",
                 "platform": "codeforces"
               }
@@ -18331,8 +18331,8 @@
           },
           "calendar": {
             "range": [
-              "2026-10-19",
-              "2026-12-13"
+              "2026-10-20",
+              "2026-12-14"
             ],
             "cellSize": "auto",
             "splitLine": {
@@ -24611,7 +24611,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -24630,7 +24629,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -24667,7 +24667,6 @@
                 "symbolSize": 5,
                 "connectNulls": false,
                 "data": [
-                  null,
                   {
                     "value": 983.3,
                     "solved": 6
@@ -24710,6 +24709,7 @@
                     "value": 1600.0,
                     "solved": 1
                   },
+                  null,
                   null,
                   null,
                   null,
@@ -24875,7 +24875,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -24894,7 +24893,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -24933,10 +24933,6 @@
                 "connectNulls": false,
                 "data": [
                   {
-                    "value": 3.0,
-                    "solved": 1
-                  },
-                  {
                     "value": 3.9,
                     "solved": 8
                   },
@@ -24959,6 +24955,7 @@
                     "value": 4.0,
                     "solved": 10
                   },
+                  null,
                   null,
                   null,
                   null,
@@ -25243,7 +25240,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -25262,7 +25258,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -25300,7 +25297,6 @@
                 "symbolSize": 5,
                 "connectNulls": false,
                 "data": [
-                  null,
                   {
                     "value": 1.0,
                     "solved": 3
@@ -25325,6 +25321,7 @@
                     "value": 2.0,
                     "solved": 1
                   },
+                  null,
                   null,
                   null,
                   null,
@@ -25505,20 +25502,20 @@
         "current": 1,
         "longest": 18,
         "last_active": "2026-12-13",
-        "days_since_last": 0,
+        "days_since_last": 1,
         "is_broken": false
       },
       "weekly": {
         "this_week": {
+          "ac": 0,
+          "subs": 0
+        },
+        "last_week": {
           "ac": 1,
           "subs": 2
         },
-        "last_week": {
-          "ac": 4,
-          "subs": 5
-        },
-        "ac_delta": -75,
-        "subs_delta": -60
+        "ac_delta": -100,
+        "subs_delta": -100
       },
       "achievements": {
         "achievements": [
@@ -27336,11 +27333,6 @@
       "coachTips": {
         "collapsed": [
           {
-            "icon": "⚠️",
-            "accent": "amber",
-            "text": "本周日均 0.1 题，上周日均 0.6 题——先把热度捡回来"
-          },
-          {
             "icon": "🚀",
             "accent": "green",
             "text": "距「蓝名在望」只差 3% 进度——集中火力冲一下"
@@ -27355,35 +27347,35 @@
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 2254E Chronostasis · 第1轮 · 超期 116 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1279 的 +221）· binary search,data structures,greedy",
+                "text": "1500 2254E Chronostasis · 第1轮 · 超期 117 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1279 的 +221）· binary search,data structures,greedy",
                 "problem_id": "2254E",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1300 2248C Maximize the Score · 第1轮 · 超期 106 天 · ⚡自动 · ⚡自动入队：难度 1300（超当前 rating 1080 的 +220）· dp,greedy",
+                "text": "1300 2248C Maximize the Score · 第1轮 · 超期 107 天 · ⚡自动 · ⚡自动入队：难度 1300（超当前 rating 1080 的 +220）· dp,greedy",
                 "problem_id": "2248C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1400 2252C Risky Tower · 第1轮 · 超期 106 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1132 的 +268）· binary search,brute force,data structures,greedy,sortings",
+                "text": "1400 2252C Risky Tower · 第1轮 · 超期 107 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1132 的 +268）· binary search,brute force,data structures,greedy,sortings",
                 "problem_id": "2252C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1600 1033C Permutation Game · 第1轮 · 超期 91 天 · ⚡自动 · ⚡自动入队：难度 1600（超当前 rating 1341 的 +259）· brute force,dp,games",
+                "text": "1600 1033C Permutation Game · 第1轮 · 超期 92 天 · ⚡自动 · ⚡自动入队：难度 1600（超当前 rating 1341 的 +259）· brute force,dp,games",
                 "problem_id": "1033C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 82 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1286 的 +214）· 2-sat,constructive algorithms,greedy",
+                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 83 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1286 的 +214）· 2-sat,constructive algorithms,greedy",
                 "problem_id": "2259E",
                 "platform": "codeforces"
               }
@@ -27676,8 +27668,8 @@
           },
           "calendar": {
             "range": [
-              "2026-10-19",
-              "2026-12-13"
+              "2026-10-20",
+              "2026-12-14"
             ],
             "cellSize": "auto",
             "splitLine": {
@@ -27734,10 +27726,6 @@
               "type": "heatmap",
               "coordinateSystem": "calendar",
               "data": [
-                [
-                  "2026-10-19",
-                  4
-                ],
                 [
                   "2026-10-20",
                   3
@@ -34509,7 +34497,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -34528,7 +34515,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -34565,10 +34553,6 @@
                 "symbolSize": 5,
                 "connectNulls": false,
                 "data": [
-                  {
-                    "value": 1033.3,
-                    "solved": 3
-                  },
                   {
                     "value": 1060.0,
                     "solved": 10
@@ -34632,6 +34616,7 @@
                     "value": 800.0,
                     "solved": 1
                   },
+                  null,
                   null
                 ],
                 "lineStyle": {
@@ -34791,7 +34776,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -34810,7 +34794,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -34850,10 +34835,6 @@
                 "data": [
                   {
                     "value": 3.0,
-                    "solved": 1
-                  },
-                  {
-                    "value": 3.0,
                     "solved": 11
                   },
                   {
@@ -34884,6 +34865,7 @@
                     "value": 4.0,
                     "solved": 10
                   },
+                  null,
                   null,
                   null,
                   null,
@@ -35168,7 +35150,6 @@
                 "interval": 2
               },
               "data": [
-                "2026-W31",
                 "2026-W32",
                 "2026-W33",
                 "2026-W34",
@@ -35187,7 +35168,8 @@
                 "2026-W47",
                 "2026-W48",
                 "2026-W49",
-                "2026-W50"
+                "2026-W50",
+                "2026-W51"
               ]
             },
             "yAxis": {
@@ -35226,7 +35208,6 @@
                 "connectNulls": false,
                 "data": [
                   null,
-                  null,
                   {
                     "value": 1.2,
                     "solved": 5
@@ -35245,6 +35226,7 @@
                     "value": 2.0,
                     "solved": 1
                   },
+                  null,
                   null,
                   null,
                   null,
@@ -36594,5 +36576,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-13 21:07"
+  "exportedAt": "2026-12-14 00:07"
 }

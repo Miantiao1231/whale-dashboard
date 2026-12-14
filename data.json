@@ -22,7 +22,7 @@
         "current": 7,
         "longest": 53,
         "last_active": "2026-12-14",
-        "days_since_last": 0,
+        "days_since_last": 1,
         "is_broken": false
       },
       "weekly": {
@@ -1867,35 +1867,35 @@
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1900 1092F Tree with Maximum Cost · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· dfs and similar,dp,trees",
+                "text": "1900 1092F Tree with Maximum Cost · 第3轮 · 超期 85 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· dfs and similar,dp,trees",
                 "problem_id": "1092F",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1900 547B Mike and Feet · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· binary search,data structures,dp,dsu",
+                "text": "1900 547B Mike and Feet · 第3轮 · 超期 85 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· binary search,data structures,dp,dsu",
                 "problem_id": "547B",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1900 1313C2 Skyscrapers (hard version) · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· data structures,dp,greedy",
+                "text": "1900 1313C2 Skyscrapers (hard version) · 第3轮 · 超期 85 天 · ⚡自动 · ⚡自动入队：难度 1900（超当前 rating 1683 的 +217）· data structures,dp,greedy",
                 "problem_id": "1313C2",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "2000 1132F Clear the String · 第3轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· dp",
+                "text": "2000 1132F Clear the String · 第3轮 · 超期 85 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· dp",
                 "problem_id": "1132F",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "2000 2257E Busy Beaver · 第3轮 · 超期 82 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· brute force,data structures,divide and conquer,dp,greedy,implementation,sortings",
+                "text": "2000 2257E Busy Beaver · 第3轮 · 超期 83 天 · ⚡自动 · ⚡自动入队：难度 2000（超当前 rating 1765 的 +235）· brute force,data structures,divide and conquer,dp,greedy,implementation,sortings",
                 "problem_id": "2257E",
                 "platform": "codeforces"
               }
@@ -2183,8 +2183,8 @@
           },
           "calendar": {
             "range": [
-              "2026-10-20",
-              "2026-12-14"
+              "2026-10-21",
+              "2026-12-15"
             ],
             "cellSize": "auto",
             "splitLine": {
@@ -2241,10 +2241,6 @@
               "type": "heatmap",
               "coordinateSystem": "calendar",
               "data": [
-                [
-                  "2026-10-20",
-                  4
-                ],
                 [
                   "2026-10-21",
                   7
@@ -16249,7 +16245,7 @@
     },
     "Guitaring": {
       "stats": {
-        "week_ac": 3,
+        "week_ac": 0,
         "total_ac": 384,
         "total_subs": 1289,
         "ac_rate": 36.5,
@@ -16259,7 +16255,7 @@
         "current": 1,
         "longest": 14,
         "last_active": "2026-12-07",
-        "days_since_last": 7,
+        "days_since_last": 8,
         "is_broken": true
       },
       "weekly": {
@@ -18109,28 +18105,28 @@
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 94 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1259 的 +241）· 2-sat,constructive algorithms,greedy",
+                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 95 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1259 的 +241）· 2-sat,constructive algorithms,greedy",
                 "problem_id": "2259E",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1400 2252C Risky Tower · 第3轮 · 超期 89 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1162 的 +238）· binary search,brute force,data structures,greedy,sortings",
+                "text": "1400 2252C Risky Tower · 第3轮 · 超期 90 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1162 的 +238）· binary search,brute force,data structures,greedy,sortings",
                 "problem_id": "2252C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 1791F Range Update Point Query · 第1轮 · 超期 71 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1200 的 +300）· binary search,brute force,data structures",
+                "text": "1500 1791F Range Update Point Query · 第1轮 · 超期 72 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1200 的 +300）· binary search,brute force,data structures",
                 "problem_id": "1791F",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1400 2271C XOR Problem · 第1轮 · 超期 52 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1148 的 +252）· bitmasks,constructive algorithms,graphs,greedy,math",
+                "text": "1400 2271C XOR Problem · 第1轮 · 超期 53 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1148 的 +252）· bitmasks,constructive algorithms,graphs,greedy,math",
                 "problem_id": "2271C",
                 "platform": "codeforces"
               }
@@ -18418,8 +18414,8 @@
           },
           "calendar": {
             "range": [
-              "2026-10-20",
-              "2026-12-14"
+              "2026-10-21",
+              "2026-12-15"
             ],
             "cellSize": "auto",
             "splitLine": {
@@ -25579,9 +25575,9 @@
     },
     "lywyb": {
       "stats": {
-        "week_ac": 7,
-        "total_ac": 547,
-        "total_subs": 1401,
+        "week_ac": 8,
+        "total_ac": 548,
+        "total_subs": 1403,
         "ac_rate": 43.3,
         "topic_count": 18
       },
@@ -25589,20 +25585,20 @@
         "current": 2,
         "longest": 18,
         "last_active": "2026-12-14",
-        "days_since_last": 0,
+        "days_since_last": 1,
         "is_broken": false
       },
       "weekly": {
         "this_week": {
-          "ac": 6,
-          "subs": 10
+          "ac": 7,
+          "subs": 12
         },
         "last_week": {
           "ac": 1,
           "subs": 2
         },
-        "ac_delta": 500,
-        "subs_delta": 400
+        "ac_delta": 600,
+        "subs_delta": 500
       },
       "achievements": {
         "achievements": [
@@ -25659,19 +25655,6 @@
             "unlock_hint": "解决难度 >= 2200 的题目"
           },
           {
-            "id": "es_2",
-            "name": "一发入魂",
-            "icon": "💥",
-            "type": "avg_subs",
-            "target": 2,
-            "color": "purple",
-            "earned": false,
-            "progress": 87,
-            "current": 2.31,
-            "earned_date": null,
-            "unlock_hint": "平均每 AC 一题 ≤ 2 次提交"
-          },
-          {
             "id": "r_1700",
             "name": "蓝名中坚",
             "icon": "💪",
@@ -25696,6 +25679,19 @@
             "current": 18,
             "earned_date": null,
             "unlock_hint": "连续 21 天打卡"
+          },
+          {
+            "id": "es_2",
+            "name": "一发入魂",
+            "icon": "💥",
+            "type": "avg_subs",
+            "target": 2,
+            "color": "purple",
+            "earned": false,
+            "progress": 86,
+            "current": 2.32,
+            "earned_date": null,
+            "unlock_hint": "平均每 AC 一题 ≤ 2 次提交"
           },
           {
             "id": "fn_ac_rate_50",
@@ -25849,7 +25845,7 @@
             "color": "purple",
             "earned": false,
             "progress": 73,
-            "current": 547,
+            "current": 548,
             "earned_date": null,
             "unlock_hint": "累计 AC 750 题"
           },
@@ -25875,7 +25871,7 @@
             "color": "orange",
             "earned": false,
             "progress": 70,
-            "current": 1401,
+            "current": 1403,
             "earned_date": null,
             "unlock_hint": "累计提交 2000 次"
           },
@@ -25992,7 +25988,7 @@
             "color": "orange",
             "earned": false,
             "progress": 55,
-            "current": 547,
+            "current": 548,
             "earned_date": null,
             "unlock_hint": "累计 AC 1000 题"
           },
@@ -26005,7 +26001,7 @@
             "color": "red",
             "earned": false,
             "progress": 49,
-            "current": 245,
+            "current": 246,
             "earned_date": null,
             "unlock_hint": "CF 平台 AC 500 题"
           },
@@ -26043,8 +26039,8 @@
             "target": 1500,
             "color": "orange",
             "earned": false,
-            "progress": 36,
-            "current": 547,
+            "progress": 37,
+            "current": 548,
             "earned_date": null,
             "unlock_hint": "累计 AC 1500 题"
           },
@@ -26096,7 +26092,7 @@
             "color": "red",
             "earned": false,
             "progress": 28,
-            "current": 1401,
+            "current": 1403,
             "earned_date": null,
             "unlock_hint": "累计提交 5000 次"
           },
@@ -26109,7 +26105,7 @@
             "color": "red",
             "earned": false,
             "progress": 27,
-            "current": 547,
+            "current": 548,
             "earned_date": null,
             "unlock_hint": "累计 AC 2000 题"
           },
@@ -26122,7 +26118,7 @@
             "color": "red",
             "earned": false,
             "progress": 18,
-            "current": 547,
+            "current": 548,
             "earned_date": null,
             "unlock_hint": "累计 AC 3000 题"
           },
@@ -26148,7 +26144,7 @@
             "color": "red",
             "earned": false,
             "progress": 11,
-            "current": 547,
+            "current": 548,
             "earned_date": null,
             "unlock_hint": "累计 AC 5000 题"
           },
@@ -27227,7 +27223,7 @@
             "color": "green",
             "earned": true,
             "progress": 100,
-            "current": 2.31,
+            "current": 2.32,
             "earned_date": "2025-10-19",
             "unlock_hint": "平均每 AC 一题 ≤ 4 次提交"
           },
@@ -27240,7 +27236,7 @@
             "color": "blue",
             "earned": true,
             "progress": 100,
-            "current": 2.31,
+            "current": 2.32,
             "earned_date": "2025-10-19",
             "unlock_hint": "平均每 AC 一题 ≤ 3 次提交"
           },
@@ -27434,35 +27430,35 @@
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 2254E Chronostasis · 第1轮 · 超期 117 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1279 的 +221）· binary search,data structures,greedy",
+                "text": "1500 2254E Chronostasis · 第1轮 · 超期 118 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1279 的 +221）· binary search,data structures,greedy",
                 "problem_id": "2254E",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1300 2248C Maximize the Score · 第1轮 · 超期 107 天 · ⚡自动 · ⚡自动入队：难度 1300（超当前 rating 1080 的 +220）· dp,greedy",
+                "text": "1300 2248C Maximize the Score · 第1轮 · 超期 108 天 · ⚡自动 · ⚡自动入队：难度 1300（超当前 rating 1080 的 +220）· dp,greedy",
                 "problem_id": "2248C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1400 2252C Risky Tower · 第1轮 · 超期 107 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1132 的 +268）· binary search,brute force,data structures,greedy,sortings",
+                "text": "1400 2252C Risky Tower · 第1轮 · 超期 108 天 · ⚡自动 · ⚡自动入队：难度 1400（超当前 rating 1132 的 +268）· binary search,brute force,data structures,greedy,sortings",
                 "problem_id": "2252C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1600 1033C Permutation Game · 第1轮 · 超期 92 天 · ⚡自动 · ⚡自动入队：难度 1600（超当前 rating 1341 的 +259）· brute force,dp,games",
+                "text": "1600 1033C Permutation Game · 第1轮 · 超期 93 天 · ⚡自动 · ⚡自动入队：难度 1600（超当前 rating 1341 的 +259）· brute force,dp,games",
                 "problem_id": "1033C",
                 "platform": "codeforces"
               },
               {
                 "icon": "⚡",
                 "accent": "red",
-                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 83 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1286 的 +214）· 2-sat,constructive algorithms,greedy",
+                "text": "1500 2259E Treasure Map Destruction (Constructive Version) · 第1轮 · 超期 84 天 · ⚡自动 · ⚡自动入队：难度 1500（超当前 rating 1286 的 +214）· 2-sat,constructive algorithms,greedy",
                 "problem_id": "2259E",
                 "platform": "codeforces"
               }
@@ -27528,6 +27524,20 @@
       },
       "lastSubmitDate": "2026-12-14",
       "recentSubmissions": [
+        {
+          "time": "22:59",
+          "date": "2026-12-14",
+          "platform": "codeforces",
+          "problem": "105257B",
+          "verdict": "AC"
+        },
+        {
+          "time": "21:50",
+          "date": "2026-12-14",
+          "platform": "codeforces",
+          "problem": "105257B",
+          "verdict": "WA"
+        },
         {
           "time": "18:43",
           "date": "2026-12-14",
@@ -27723,20 +27733,6 @@
           "platform": "codeforces",
           "problem": "1968E",
           "verdict": "AC"
-        },
-        {
-          "time": "17:55",
-          "date": "2026-11-26",
-          "platform": "codeforces",
-          "problem": "2057C",
-          "verdict": "AC"
-        },
-        {
-          "time": "17:42",
-          "date": "2026-11-26",
-          "platform": "codeforces",
-          "problem": "2057C",
-          "verdict": "WA"
         }
       ],
       "charts": {
@@ -27755,8 +27751,8 @@
           },
           "calendar": {
             "range": [
-              "2026-10-20",
-              "2026-12-14"
+              "2026-10-21",
+              "2026-12-15"
             ],
             "cellSize": "auto",
             "splitLine": {
@@ -27795,7 +27791,7 @@
           },
           "visualMap": {
             "min": 0,
-            "max": 6,
+            "max": 7,
             "calculable": false,
             "show": false,
             "inRange": {
@@ -27813,10 +27809,6 @@
               "type": "heatmap",
               "coordinateSystem": "calendar",
               "data": [
-                [
-                  "2026-10-20",
-                  3
-                ],
                 [
                   "2026-10-21",
                   2
@@ -27975,7 +27967,7 @@
                 ],
                 [
                   "2026-12-14",
-                  6
+                  7
                 ]
               ]
             }
@@ -28057,7 +28049,7 @@
               "type": "bar",
               "data": [
                 {
-                  "value": 607,
+                  "value": 608,
                   "itemStyle": {
                     "color": "#2E9B77",
                     "borderRadius": [
@@ -28069,7 +28061,7 @@
                   }
                 },
                 {
-                  "value": 382,
+                  "value": 383,
                   "itemStyle": {
                     "color": "#D16262",
                     "borderRadius": [
@@ -30642,6 +30634,10 @@
                 ],
                 [
                   "2026-12-13",
+                  800
+                ],
+                [
+                  "2026-12-14",
                   800
                 ],
                 [
@@ -33854,6 +33850,10 @@
                 [
                   "2026-12-14",
                   800
+                ],
+                [
+                  "2026-12-14",
+                  800
                 ]
               ],
               "symbolSize": 5,
@@ -33950,7 +33950,7 @@
                 6,
                 1,
                 1,
-                6
+                7
               ],
               "barWidth": "55%",
               "itemStyle": {
@@ -36707,5 +36707,5 @@
       "backgroundColor": "transparent"
     }
   },
-  "exportedAt": "2026-12-14 21:07"
+  "exportedAt": "2026-12-15 00:07"
 }
